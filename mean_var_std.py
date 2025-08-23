@@ -3,21 +3,31 @@ import numpy as np
 
 def main():
     # a = np.array([0,1,2,3,4,5,6,7,8])
-    b = calculate([0,1,2,3,4,5,6,7,8])
+    inputList  = input("Enter a list of numbers separated by spaces: ")
+    b = calculate(inputList)
     print("Ovo stampam: ", b)
 
 def calculate(a):
-    a = np.array(a)
 
-    matrix = np.reshape(a, (3,3))
+    lista = a.split()
+    print("Lista: ", lista)
+    try:
+        # Convert strings to integers
+        lista = [int(x) for x in lista]
+        lista = np.array(lista)
+    except ValueError:
+        print("Invalid input. Please enter a list of numbers separated by spaces.")
+        return None
+
+    matrix = np.reshape(lista, (3,3))
     
 
-    mean = np.mean(a)
-    var = np.var(a)
-    std = np.std(a)
-    max = np.max(a)
-    min = np.min(a)
-    sum = np.sum(a)
+    mean = np.mean(lista)
+    var = np.var(lista)
+    std = np.std(lista)
+    max = np.max(lista)
+    min = np.min(lista)
+    sum = np.sum(lista)
 
     calculations = {
         'mean': [
