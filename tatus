@@ -1,0 +1,2 @@
+[33m3ad3bb4[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m Fix: Convert split string values to integers for proper numpy array operations
+[33mc37de85[m Initial commit: Mean-Variance-StandardDeviationCalculator with statistical calculations
